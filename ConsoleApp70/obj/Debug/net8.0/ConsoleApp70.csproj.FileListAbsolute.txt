@@ -13,3 +13,7 @@ C:\Users\Стас Бєлкін\source\repos\ConsoleApp70\ConsoleApp70\obj\Debug\
 C:\Users\Стас Бєлкін\source\repos\ConsoleApp70\ConsoleApp70\obj\Debug\net8.0\ConsoleApp70.pdb
 C:\Users\Стас Бєлкін\source\repos\ConsoleApp70\ConsoleApp70\obj\Debug\net8.0\ConsoleApp70.genruntimeconfig.cache
 C:\Users\Стас Бєлкін\source\repos\ConsoleApp70\ConsoleApp70\obj\Debug\net8.0\ref\ConsoleApp70.dll
+C:\Users\Стас Бєлкін\source\repos\ConsoleApp70\ConsoleApp70\obj\Debug\net8.0\ConsoleApp70.csproj.AssemblyReference.cache
+C:\Users\Стас Бєлкін\source\repos\ConsoleApp70\ConsoleApp70\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Стас Бєлкін\source\repos\ConsoleApp70\ConsoleApp70\bin\Debug\net8.0\Telegram.Bot.dll
+C:\Users\Стас Бєлкін\source\repos\ConsoleApp70\ConsoleApp70\obj\Debug\net8.0\ConsoleA.C6B9019A.Up2Date

@@ -8,27 +8,27 @@ namespace KP
     public class QuoteApiService
     {
         private static readonly HttpClient _httpClient = new HttpClient();
-        private readonly string _apiUrl = "https://zenquotes.io/api/random";
-        public async Task<QuoteModel> GetRandomQuoteAsync()
+
+        public async Task<List<QuoteModel>> LoadAllQuotesAsync()
         {
             try
             {
-                Console.WriteLine("Відправляємо запит до ZenQuotes API...");
-                //отримуємо JSON з сервера
-                string responseJson = await _httpClient.GetStringAsync(_apiUrl);
-                var quotes = JsonSerializer.Deserialize<List<QuoteModel>>(responseJson);
+                Console.WriteLine("[System]: Завантажуємо повну базу цитат з DummyJSON...");
 
-                if (quotes != null && quotes.Count > 0)
+                string responseJson = await _httpClient.GetStringAsync("https://dummyjson.com/quotes?limit=0");
+                var data = JsonSerializer.Deserialize<QuoteResponse>(responseJson);
+
+                if (data != null && data.Quotes != null)
                 {
-                    return quotes[0];
+                    Console.WriteLine($"[System]: Успішно завантажено {data.Quotes.Count} цитат в оперативну пам'ять!");
+                    return data.Quotes;
                 }
-
-                return null;
+                return new List<QuoteModel>();
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"[Помилка мережі]: {ex.Message}");
-                return null;
+                Console.WriteLine($"[System error]: {ex.Message}");
+                return new List<QuoteModel>();
             }
         }
     }

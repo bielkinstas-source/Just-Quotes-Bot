@@ -7,22 +7,12 @@ namespace KP
         static async Task Main(string[] args)
         {
             Console.OutputEncoding = System.Text.Encoding.UTF8;
-
-            Console.WriteLine("ПРОТОТИП API ЦИТАТ\n");
-            QuoteApiService apiService = new QuoteApiService();
-            QuoteModel quote = await apiService.GetRandomQuoteAsync();
-            Console.WriteLine("\nРЕЗУЛЬТАТ");
-            if (quote != null)
-            {
-                Console.WriteLine($"Цитата:\"{quote.Text}\"");
-                Console.WriteLine($"Автор:{quote.Author}");
-            }
-            else
-            {
-                Console.WriteLine("Не вдалося отримати мотивацію.");
-            }
-            Console.WriteLine("\nНатисніть будь-яку клавішу для завершення...");
-            Console.ReadKey();
+            Console.WriteLine("БОТ");
+            QuoteApiService quoteApi = new QuoteApiService();
+            string botToken = "8536481430:AAFcwAkKXMK1Z50Kwr38P18ZFgJDfoVmXeA";
+            TelegramBotService botService = new TelegramBotService(botToken, quoteApi);
+            botService.Start();
+            Console.ReadLine();
         }
     }
 }

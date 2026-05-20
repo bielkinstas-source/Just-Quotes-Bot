@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|c:\\users\\\u0441\u0442\u0430\u0441 \u0431\u0454\u043B\u043A\u0456\u043D\\source\\repos\\consoleapp70\\consoleapp70\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|solutionrelative:consoleapp70\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|c:\\users\\\u0441\u0442\u0430\u0441 \u0431\u0454\u043B\u043A\u0456\u043D\\source\\repos\\consoleapp70\\consoleapp70\\telegrambotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|solutionrelative:consoleapp70\\telegrambotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|c:\\users\\\u0441\u0442\u0430\u0441 \u0431\u0454\u043B\u043A\u0456\u043D\\source\\repos\\consoleapp70\\consoleapp70\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|solutionrelative:consoleapp70\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|c:\\users\\\u0441\u0442\u0430\u0441 \u0431\u0454\u043B\u043A\u0456\u043D\\source\\repos\\consoleapp70\\consoleapp70\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|solutionrelative:consoleapp70\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|c:\\users\\\u0441\u0442\u0430\u0441 \u0431\u0454\u043B\u043A\u0456\u043D\\source\\repos\\consoleapp70\\consoleapp70\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|solutionrelative:consoleapp70\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|c:\\users\\\u0441\u0442\u0430\u0441 \u0431\u0454\u043B\u043A\u0456\u043D\\source\\repos\\consoleapp70\\consoleapp70\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63D65CC2-9889-4322-8B30-A2939DC42CC4}|ConsoleApp70\\ConsoleApp70.csproj|solutionrelative:consoleapp70\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,7 +34,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "TelegramBotService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\ConsoleApp70\\TelegramBotService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp70\\TelegramBotService.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\ConsoleApp70\\TelegramBotService.cs",
+              "RelativeToolTip": "ConsoleApp70\\TelegramBotService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:28:04.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\ConsoleApp70\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp70\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\ConsoleApp70\\Program.cs",
+              "RelativeToolTip": "ConsoleApp70\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T18:08:28.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "apiservice.cs",
               "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\ConsoleApp70\\apiservice.cs",
               "RelativeDocumentMoniker": "ConsoleApp70\\apiservice.cs",
@@ -43,27 +73,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "model.cs",
               "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\ConsoleApp70\\model.cs",
               "RelativeDocumentMoniker": "ConsoleApp70\\model.cs",
               "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\ConsoleApp70\\model.cs",
               "RelativeToolTip": "ConsoleApp70\\model.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-23T18:08:45.36Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\ConsoleApp70\\Program.cs",
-              "RelativeDocumentMoniker": "ConsoleApp70\\Program.cs",
-              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441 \u0411\u0454\u043B\u043A\u0456\u043D\\source\\repos\\ConsoleApp70\\ConsoleApp70\\Program.cs",
-              "RelativeToolTip": "ConsoleApp70\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-23T18:08:28.171Z",
+              "WhenOpened": "2026-04-23T18:08:45.36Z",
               "EditorCaption": ""
             }
           ]
